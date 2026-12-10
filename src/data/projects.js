@@ -26,6 +26,32 @@ export const projects = [
     "Material UI",
   ]
 },
+{
+  id: "sriveda-boys-hostel",
+  name: "Sriveda Boys Hostel",
+  description:
+    "A full-stack hostel booking and management system that allows visitors to browse 2 to 6 sharing rooms, check live bed availability, submit booking enquiries, and track enquiry status using a reference number, with an admin dashboard to manage rooms, bookings, facilities, and gallery.",
+
+  image: "https://imglink.cc/cdn/mWfO0y721k.jpg",
+  liveUrl: "https://github.com/AlokM74/Sriveda_Boys_Hostel",
+
+  githubUrl:
+    "https://github.com/AlokM74/Sriveda_Boys_Hostel",
+
+  technologies: [
+    "Java",
+    "Spring Boot",
+    "Spring Data JPA",
+    "Hibernate",
+    "MySQL",
+    "REST API",
+    "React.js",
+    "JavaScript",
+    "Tailwind CSS",
+    "Axios",
+    "Maven",
+  ]
+},
   {
   id: "harmony-of-hearts",
   name: "Harmony of Hearts",

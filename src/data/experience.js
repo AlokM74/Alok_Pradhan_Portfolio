@@ -1,15 +1,16 @@
 export const experience = [
   {
-    id: 1,
-    title: 'Java Backend Developer Intern',
-    company: 'Congifyz Technology',
-    duration: 'April 2026 — July 2026',
-    responsibilities: [
-      'Assisted in designing REST API endpoints for an internal inventory system',
-      'Wrote unit tests and documented endpoints with Swagger/OpenAPI',
-      'Optimized SQL queries, reducing average response time by 30%',
-      'Participated in code reviews and daily stand-ups within an Agile team',
-    ],
-    technologies: ['Java', 'Spring Boot', 'MySQL', 'Swagger', 'Postman'],
-  },
+  id: 1,
+  title: "Java Developer Intern",
+  company: "Cognifyz Technologies",
+  duration: "April 2026 — July 2026",
+  location: "Remote",
+  responsibilities: [
+    "Developed backend features using Java and Spring Boot, following RESTful API design practices.",
+    "Implemented and tested API endpoints using Core Java and Spring Boot, ensuring correct request handling and responses.",
+    "Validated API responses using Postman, and debugged and resolved application issues to improve reliability.",
+    "Applied clean coding practices, Git version control, and Maven for build management while working on backend tasks.",
+  ],
+  technologies: ["Java", "Spring Boot", "REST API", "Postman", "Git", "Maven"],
+}
 ]

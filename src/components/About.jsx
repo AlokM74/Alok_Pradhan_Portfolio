@@ -8,22 +8,22 @@ const cards = [
   {
     icon: CodeIcon,
     title: 'Summary',
-    body: 'A Java Full Stack Developer with hands-on experience building REST APIs and responsive web applications, focused on writing maintainable, well-tested code.',
+    body: 'Java Full Stack Developer with a strong foundation in Core Java, OOP, Spring Boot, Spring Security, Hibernate, and React.js. Experienced in developing RESTful APIs, implementing JWT authentication, and building database-driven web applications.',
   },
   {
     icon: FlagIcon,
     title: 'Objective',
-    body: 'Looking to contribute to a product engineering team where I can grow my backend architecture skills while shipping features users actually rely on.',
+    body: 'Looking for an entry-level Java Developer or Full Stack Developer role where I can contribute to real products, learn from experienced engineers, and grow my backend and system design skills.',
   },
   {
     icon: SchoolIcon,
     title: 'Education',
-    body: 'B.Tech in Computer Science & Engineering from Kalam Institute of Technology, affiliated with BPUT, Odisha.',
+    body: 'B.Tech in Computer Science & Engineering (2022 to 2026) from Kalam Institute of Technology, Berhampur, affiliated with BPUT, Odisha. CGPA: 8.01.',
   },
   {
     icon: BuildIcon,
     title: 'Technologies',
-    body: 'Java, Spring Boot, React, MySQL, MongoDB, Docker, AWS — with REST API design and JWT-based auth as daily tools.',
+    body: 'Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, React.js, MySQL, REST APIs, JWT, Docker, Git, with working knowledge of AWS.',
   },
 ]
 
@@ -37,8 +37,7 @@ export default function About() {
             About Me
           </h2>
           <p className="mt-3 max-w-2xl text-slate-600">
-            A quick look at how I work, what I&apos;m aiming for, and the
-            background that got me here.
+            A quick look at what I've built, what I'm aiming for, and the background behind it.
           </p>
         </Reveal>
 

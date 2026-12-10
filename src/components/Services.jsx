@@ -9,25 +9,25 @@ const services = [
     icon: WebIcon,
     title: 'Web Development',
     description:
-      'Responsive, accessible interfaces built with React, Tailwind CSS, and Material UI.',
+      'Build responsive, user-friendly interfaces using React.js, Tailwind CSS, Material UI and modern JavaScript.',
   },
   {
     icon: StorageIcon,
     title: 'Backend Development',
     description:
-      'Robust server-side logic and data modeling with Java, Spring Boot, MySQL, and MongoDB.',
+      'Develop scalable backend applications using Java, Spring Boot, Spring Security, Spring Data JPA and MySQL.',
   },
   {
     icon: ApiIcon,
     title: 'REST API Development',
     description:
-      'Well-documented, secure REST APIs with JWT authentication and Swagger/OpenAPI specs.',
+      'Design secure RESTful APIs with JWT authentication, role-based authorization, validation, and Swagger documentation.',
   },
   {
     icon: IntegrationInstructionsIcon,
     title: 'Full Stack Development',
     description:
-      'End-to-end ownership — from database schema to a polished, deployed user interface.',
+      'Build end-to-end web applications by integrating React.js frontends with Java Spring Boot backends and relational databases.',
   },
 ]
 
@@ -38,7 +38,7 @@ export default function Services() {
         <Reveal>
           <p className="section-label">06 — services</p>
           <h2 className="mt-2 text-2xl font-semibold text-ink sm:text-3xl">
-            What I Can Help With
+            What I Can Help With → My Development Expertise
           </h2>
         </Reveal>
 

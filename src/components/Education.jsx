@@ -32,9 +32,6 @@ export default function Education() {
                     {item.institution}
                   </p>
                   <p className="text-sm text-slate-500">{item.branch}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                    {item.description}
-                  </p>
                 </div>
               </div>
             </StaggerItem>
