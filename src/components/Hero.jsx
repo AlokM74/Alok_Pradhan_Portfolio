@@ -10,6 +10,7 @@ import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import DownloadIcon from "@mui/icons-material/FileDownload";
 import ThreeHero from "./ThreeHero.jsx";
 import resume from "../assets/Alok_Pradhan_Resume.pdf";
+import TypingRole from "./TypingRole.jsx";
 
 const NAME_COLORS = ["#A9662B", "#3B5170", "#3FA96A", "#D9A02B"];
 
@@ -124,9 +125,9 @@ export default function Hero() {
 
           <motion.p
             variants={shouldReduceMotion ? undefined : item}
-            className="hero-kicker mt-3 text-xl font-medium text-coffee-light sm:text-2xl"
+            className="hero-kicker mt-3 min-h-[2em] text-xl font-medium text-coffee-light sm:text-2xl"
           >
-            Java Full Stack Developer
+            <TypingRole />
           </motion.p>
 
           <motion.p

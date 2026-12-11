@@ -1,0 +1,531 @@
+
+/* =========================================
+   PRELOADER MAIN SCREEN
+========================================= */
+
+.preloader-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  background: #080808;
+  color: #ffffff;
+  font-family: Inter, sans-serif;
+
+  opacity: 1;
+  transition:
+    opacity 0.65s ease,
+    transform 0.65s ease;
+}
+
+.preloader-exit {
+  opacity: 0;
+  transform: scale(1.02);
+  pointer-events: none;
+}
+
+
+/* =========================================
+   BACKGROUND GRID
+========================================= */
+
+.preloader-grid {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px
+    );
+
+  background-size: 55px 55px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 25%,
+    black 75%,
+    transparent
+  );
+
+  animation: gridMove 15s linear infinite;
+}
+
+
+/* =========================================
+   CRIMSON GLOW
+========================================= */
+
+.preloader-glow {
+  position: absolute;
+
+  width: 420px;
+  height: 420px;
+
+  border-radius: 50%;
+
+  background: #7a1f1f;
+  opacity: 0.13;
+
+  filter: blur(140px);
+
+  animation: glowPulse 4s ease-in-out infinite;
+}
+
+
+/* =========================================
+   FLOATING PARTICLES
+========================================= */
+
+.preloader-particles {
+  position: absolute;
+  inset: 0;
+
+  opacity: 0.35;
+
+  background-image:
+    radial-gradient(2px 2px at 15% 25%, #ffffff, transparent),
+    radial-gradient(2px 2px at 75% 35%, #7a1f1f, transparent),
+    radial-gradient(2px 2px at 45% 80%, #ffffff, transparent),
+    radial-gradient(2px 2px at 85% 75%, #7a1f1f, transparent);
+
+  background-size: 280px 280px;
+
+  animation: particleFloat 12s linear infinite;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.preloader-content {
+  position: relative;
+  z-index: 2;
+
+  width: min(90%, 620px);
+
+  text-align: center;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.preloader-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+  margin-bottom: 30px;
+
+  color: #999999;
+
+  font-size: 15px;
+  letter-spacing: 4px;
+}
+
+.preloader-brand span {
+  width: 28px;
+  height: 1px;
+
+  background: #7a1f1f;
+}
+
+
+/* =========================================
+   NAME ANIMATION
+========================================= */
+
+.preloader-name {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  color: #ffffff;
+
+  font-size: clamp(32px, 7vw, 64px) !important;
+  font-weight: 800 !important;
+
+  letter-spacing: clamp(2px, 1vw, 7px) !important;
+}
+
+.preloader-name span {
+  opacity: 0;
+  transform: translateY(20px);
+
+  animation: letterReveal 0.6s ease forwards;
+}
+
+
+/* =========================================
+   PROFESSIONAL TITLE
+========================================= */
+
+.preloader-role {
+  margin-top: 15px !important;
+
+  color: #aaaaaa;
+
+  font-size: 20px !important;
+  letter-spacing: 5px !important;
+}
+
+
+/* =========================================
+   CIRCULAR PROGRESS RING
+========================================= */
+
+.preloader-progress {
+  position: relative;
+
+  width: 120px;
+  height: 120px;
+
+  margin: 45px auto 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-ring {
+  width: 100%;
+  height: 100%;
+
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.progress-ring-background,
+.progress-ring-value {
+  fill: none;
+  stroke-width: 3;
+}
+
+.progress-ring-background {
+  stroke: #292929;
+}
+
+.progress-ring-value {
+  stroke: #a52b2b;
+  stroke-width: 3;
+
+  stroke-linecap: butt;
+
+  stroke-dasharray: 326.7256;
+  stroke-dashoffset: 326.7256;
+
+  transition: stroke-dashoffset 0.12s linear;
+
+  filter: drop-shadow(0 0 5px #7a1f1f);
+}
+
+/* Percentage Counter */
+
+.progress-counter {
+  position: absolute;
+
+  display: flex;
+  align-items: baseline;
+
+  gap: 2px;
+}
+
+.progress-counter strong {
+  color: #ffffff;
+
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.progress-counter span {
+  color: #999999;
+  font-size: 12px;
+}
+
+
+/* =========================================
+   TERMINAL CONTAINER
+========================================= */
+
+.preloader-terminal {
+  width: min(100%, 390px);
+
+  margin: 0 auto;
+
+  overflow: hidden;
+
+  text-align: left;
+
+  border: 1px solid #292929;
+  border-radius: 8px;
+
+  background: rgba(15, 15, 15, 0.85);
+}
+
+
+/* =========================================
+   TERMINAL HEADER
+========================================= */
+
+.terminal-header {
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+  padding: 0 12px;
+
+  background: #151515;
+
+  border-bottom: 1px solid #292929;
+
+  color: #777777;
+
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.terminal-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.terminal-controls span {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+}
+
+.dot-red {
+  background: #7a1f1f;
+}
+
+.dot-yellow {
+  background: #a58a42;
+}
+
+.dot-green {
+  background: #4b8058;
+}
+
+
+/* =========================================
+   TERMINAL MESSAGES
+========================================= */
+
+.terminal-body {
+  min-height: 108px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 8px;
+  padding: 13px 16px;
+}
+
+.terminal-message {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  color: #777777;
+
+  font-family: monospace;
+  font-size: 11px;
+
+  opacity: 0;
+  transform: translateX(-8px);
+
+  transition: all 0.35s ease;
+}
+
+.message-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.message-active {
+  color: #dddddd;
+}
+
+.terminal-symbol {
+  color: #a52b2b;
+}
+
+.terminal-success {
+  margin-left: auto;
+  color: #7caa81;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.preloader-footer {
+  display: flex;
+  justify-content: space-between;
+
+  gap: 10px;
+  margin-top: 35px;
+
+  color: #a09e9e;
+
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+
+/* =========================================
+   ANIMATION KEYFRAMES
+========================================= */
+
+@keyframes letterReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gridMove {
+  to {
+    background-position: 55px 55px;
+  }
+}
+
+@keyframes glowPulse {
+  50% {
+    opacity: 0.2;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes particleFloat {
+  to {
+    background-position: 100px -100px;
+  }
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .preloader-content {
+    width: 90%;
+  }
+
+  .preloader-glow {
+    width: 320px;
+    height: 320px;
+  }
+
+  .preloader-footer {
+    margin-top: 28px;
+  }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+  .preloader-brand {
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+
+  .preloader-name {
+    font-size: clamp(29px, 9vw, 42px) !important;
+    letter-spacing: 2px !important;
+  }
+
+  .preloader-role {
+    font-size: 9px !important;
+    letter-spacing: 3px !important;
+  }
+
+  .preloader-progress {
+    width: 105px;
+    height: 105px;
+
+    margin-top: 35px;
+    margin-bottom: 30px;
+  }
+
+  .preloader-terminal {
+    width: 100%;
+  }
+
+  .terminal-message {
+    font-size: 10px;
+  }
+
+  .preloader-footer {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .preloader-name {
+    font-size: 27px !important;
+  }
+
+  .preloader-role {
+    font-size: 8px !important;
+    letter-spacing: 2px !important;
+  }
+
+  .preloader-brand {
+    letter-spacing: 2px;
+  }
+
+  .preloader-footer {
+    font-size: 6px;
+  }
+}
+
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader-grid,
+  .preloader-glow,
+  .preloader-particles,
+  .preloader-name span {
+    animation: none;
+  }
+
+  .preloader-name span {
+    opacity: 1;
+    transform: none;
+  }
+}
